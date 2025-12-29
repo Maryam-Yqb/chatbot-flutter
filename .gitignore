@@ -1,0 +1,24 @@
+# Executables
+*.exe
+
+# Logs
+*.log
+server_log.txt
+
+# Credentials & config
+credentials.txt
+config.txt
+
+# Build artifacts
+build/
+*.o
+*.obj
+
+# Flutter
+flutter/build/
+flutter/.dart_tool/
+flutter/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
